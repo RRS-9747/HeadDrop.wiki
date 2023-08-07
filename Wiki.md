@@ -1,1 +1,0 @@
-Moved to [https://rrs-workstation.gitbook.io/headdrop/](https://rrs-workstation.gitbook.io/headdrop/)
