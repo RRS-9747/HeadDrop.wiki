@@ -48,6 +48,6 @@ Requires **HeadDrop Premium** and permission `headdrop.premium`:
 | `headdrop.player` | Allows a player to drop their own head upon death | `true` |
 | `headdrop.notify` | Receive update notification messages in chat | `op` |
 | `headdrop.premium` | Access `/hdp` Premium subcommands *(Premium)* | `op` |
-| `headdrop.chance1` – `headdrop.chance100` | Grants +1% to +100% bonus drop chance when `Config.Enable-Perm-Chance: true` | `false` |
+| `headdrop.chance.1` – `headdrop.chance.100` | Grants +1% to +100% bonus drop chance when `Config.Enable-Perm-Chance: true` | `false` |
 
-> **Chance Permission Tip:** If a player has multiple `headdrop.chance<N>` permissions, HeadDrop uses the **highest** value (from `100` down to `1`).
+> **Chance Permission Tip:** If a player has multiple `headdrop.chance.<N>` permissions, HeadDrop uses the **highest** value (from `100` down to `1`).

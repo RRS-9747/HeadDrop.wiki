@@ -30,7 +30,7 @@ When **PlaceholderAPI** is installed, HeadDrop automatically registers the `head
 | Placeholder | Output |
 | --- | --- |
 | `%headdrop_looting_bonus%` | Looting bonus from the player's currently held weapon (when `Enable-Looting: true`) |
-| `%headdrop_perm_bonus%` | Player's highest `headdrop.chance<1-100>` bonus (when `Enable-Perm-Chance: true`) |
+| `%headdrop_perm_bonus%` | Player's highest `headdrop.chance.<1-100>` bonus (when `Enable-Perm-Chance: true`) |
 | `%headdrop_total_bonus%` | Combined Looting + permission drop chance bonus |
 
 ---

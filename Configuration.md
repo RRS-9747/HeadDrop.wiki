@@ -34,7 +34,7 @@ Config:
 | `Require-Killer-Player` | `true` | Only drop heads when the entity is killed by a player. |
 | `Enable-Looting` | `false` | Adds the killer's Looting enchantment level to the drop chance. |
 | `Baby-HeadDrop` | `false` | Allows baby mobs to drop heads (including Baby Happy Ghast). |
-| `Enable-Perm-Chance` | `false` | Adds bonus drop chance from `headdrop.chance1`–`headdrop.chance100` permissions (highest granted permission is used). |
+| `Enable-Perm-Chance` | `false` | Adds bonus drop chance from `headdrop.chance.1`–`headdrop.chance.100` permissions (highest granted permission is used). |
 | `Nerf-Spawner` | `false` | Prevents mobs spawned from mob spawners from dropping heads. |
 | `Bounties` | `false` | Enables the Mob Bounties system *(Premium only)*. |
 | `WorldGuard-Integration` | `false` | Registers and checks the `HeadDrop` WorldGuard region flag. Requires a server restart when toggled. |
