@@ -2,7 +2,7 @@
 
 Welcome to the official **HeadDrop** documentation!
 
-**HeadDrop** is a lightweight, fully customizable player & mob head drop plugin built for **Paper** and **Folia** servers, supporting **890+ mob and mob-variant heads**, persistent lore/display names, database leaderboards, and deep plugin integrations.
+**HeadDrop** is a lightweight, fully customizable player & mob head drop plugin built for **Paper** and **Folia** servers, supporting **900+ mob and mob-variant heads**, persistent lore/display names, database leaderboards, and deep plugin integrations.
 
 ---
 

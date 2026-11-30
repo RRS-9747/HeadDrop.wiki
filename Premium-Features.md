@@ -6,7 +6,7 @@
 
 ## 1. Head Browser GUI
 
-Browse all 890+ mob and variant heads in a paginated in-game GUI (or native Cumulus form for Bedrock players via GeyserMC).
+Browse all 900+ mob and variant heads in a paginated in-game GUI (or native Cumulus form for Bedrock players via GeyserMC).
 
 - **Commands:** `/headdrop gui` or `/hdp gui`
 - **Permissions:**

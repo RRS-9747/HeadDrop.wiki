@@ -15,7 +15,7 @@ Run `/headdrop reload` after editing either file.
 
 ```yaml
 Config:
-  Version: 26.5 # Auto-managed by BoostedYAML — do not edit
+  Version: 26.6 # Auto-managed by BoostedYAML — do not edit
   Require-Killer-Player: true
   Enable-Looting: false
   Baby-HeadDrop: false
@@ -132,7 +132,7 @@ ZOMBIE:
 Customize plugin messages in `plugins/HeadDrop/lang.yml`:
 
 ```yaml
-Version: 26.5
+Version: 26.6
 MyHead-Success: "Your Head added in your inventory!"
 Head-Success: "%player%'s Head added in your inventory"
 Head-Error: "You Need to give a player name to get head!"
