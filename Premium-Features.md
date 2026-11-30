@@ -1,6 +1,6 @@
 # Premium Features
 
-**HeadDrop Premium** extends HeadDrop Free with progression, economy, visual effects, and community features. You can get HeadDrop Premium on [Modrinth](https://modrinth.com/plugin/headdrop).
+**HeadDrop Premium** extends HeadDrop Free with progression, economy, visual effects, and community features. You can get HeadDrop Premium on [SpigotMC](https://www.spigotmc.org/resources/%E2%9C%85-headdrop-premium-26-fully-customizable.111758/).
 
 ---
 

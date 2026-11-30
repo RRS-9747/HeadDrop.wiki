@@ -19,6 +19,7 @@ Welcome to the official **HeadDrop** documentation!
 
 ## Quick Links
 
-- **Downloads:** [Modrinth](https://modrinth.com/plugin/headdrop) | [SpigotMC](https://www.spigotmc.org/resources/%E2%9C%85-headdrop-1-13-1-18-2-fully-customizable.99976/) | [GitHub Releases](https://github.com/RRS-9747/HeadDrop/releases/latest)
+- **Downloads (Free):** [Modrinth](https://modrinth.com/plugin/headdrop) | [SpigotMC](https://www.spigotmc.org/resources/%E2%9C%85-headdrop-1-13-1-18-2-fully-customizable.99976/) | [GitHub Releases](https://github.com/RRS-9747/HeadDrop/releases/latest)
+- **HeadDrop Premium:** [SpigotMC](https://www.spigotmc.org/resources/%E2%9C%85-headdrop-premium-26-fully-customizable.111758/)
 - **Support & Community:** [Discord Server](https://discord.gg/fV4P2yMSgR) | [Issue Tracker](https://github.com/RRS-9747/HeadDrop/issues)
 - **Support Development:** [Ko-fi](https://ko-fi.com/rrs9747) | [Patreon](https://www.patreon.com/rrscreation)
